@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <title>EV Route Dashboard</title>
+</head>
+<body class="bg-[#0f1b2d] text-white font-sans">
+  <div class="flex flex-col md:flex-row min-h-screen">
+
+   
+    <aside class="w-full md:w-64 bg-[#1f2a3a] flex flex-col justify-between p-5">
+      <div>
+        <div class="flex items-center gap-2 mb-10">
+          <i class="fas fa-bolt text-green-500 text-2xl"></i>
+          <span class="text-xl font-bold">Ezvi EV Route</span>
+        </div>
+        <nav class="flex flex-col gap-4">
+          <a href="#" class="flex items-center gap-3 bg-green-500 rounded-lg p-3">
+            <i class="fas fa-th"></i>
+            <span>Dashboard</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 p-3 hover:bg-gray-700 rounded-lg">
+            <i class="fas fa-map"></i>
+            <span>Live Map</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 p-3 hover:bg-gray-700 rounded-lg">
+            <i class="fas fa-route"></i>
+            <span>Trip Planner</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 p-3 hover:bg-gray-700 rounded-lg">
+            <i class="fas fa-car"></i>
+            <span>My Vehicles</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 p-3 hover:bg-gray-700 rounded-lg">
+            <i class="fas fa-cog"></i>
+            <span>Settings</span>
+          </a>
+        </nav>
+      </div>
+      <div class="flex items-center gap-3 p-3 rounded-lg hover:bg-gray-700 cursor-pointer mt-5">
+        <img src="/images/2.jpg" alt="Profile" class="w-10 h-10 rounded-full">
+        <div>
+          <p class="font-semibold">Sarah Connor</p>
+          <p class="text-gray-400 text-sm">s.connor@email.com</p>
+        </div>
+      </div>
+    </aside>
+
+  
+    <main class="flex-1 p-5 md:p-10">
+      
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 gap-5 md:gap-0">
+        <h1 class="text-2xl md:text-3xl font-bold">Good morning, Sarah</h1>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <button class="bg-green-500 px-5 py-2 rounded-lg font-semibold flex items-center gap-2 justify-center">
+            <i class="fas fa-route"></i> Plan a New Trip
+          </button>
+          <button class="bg-gray-700 px-5 py-2 rounded-lg font-semibold flex items-center gap-2 justify-center">
+            <i class="fas fa-charging-station"></i> Find a Charger
+          </button>
+        </div>
+      </div>
+
+     
+      <div class="bg-[#1f2a3a] rounded-xl p-5 flex flex-col md:flex-row items-center md:justify-between mb-10 gap-5 md:gap-0">
+        <div>
+          <h2 class="font-semibold text-lg mb-2">My Tesla Model 3</h2>
+          <div class="bg-gray-700 h-4 w-full md:w-64 rounded-full overflow-hidden mb-2">
+            <div class="bg-green-500 h-4 w-[75%]"></div>
+          </div>
+          <p class="text-gray-400 mb-2">Estimated Range: 250 miles</p>
+          <button class="bg-blue-800 px-4 py-2 rounded-lg">Change Vehicle</button>
+        </div>
+        <img src="https://images.ctfassets.net/hzjmpv1aaorq/mlFGs4zv6pcj5KshgNmXA/f2d3d3c320eb982ae7ae99c1a7cded50/buy-tesla-stock-us.jpg?q=70" 
+             alt="Tesla Model 3" 
+             class="w-full md:w-64 h-40 object-cover rounded-lg">
+      </div>
+
+
+      <div class="flex flex-col lg:flex-row gap-10">
+       
+        <div class="flex-1">
+          <h3 class="text-xl font-semibold mb-5">Recent Trips</h3>
+          <div class="flex flex-col gap-3">
+            <div class="bg-[#1f2a3a] p-4 rounded-xl flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 sm:gap-0">
+              <div>
+                <p class="font-semibold">Home to Office</p>
+                <p class="text-gray-400 text-sm">May 20, 2024 - 15.2 miles</p>
+              </div>
+              <button class="bg-blue-800 px-4 py-2 rounded-lg flex items-center gap-2 justify-center">
+                <i class="fas fa-repeat"></i> Repeat Trip
+              </button>
+            </div>
+            <div class="bg-[#1f2a3a] p-4 rounded-xl flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 sm:gap-0">
+              <div>
+                <p class="font-semibold">Trip to Downtown Mall</p>
+                <p class="text-gray-400 text-sm">May 18, 2024 - 22.8 miles</p>
+              </div>
+              <button class="bg-blue-800 px-4 py-2 rounded-lg flex items-center gap-2 justify-center">
+                <i class="fas fa-repeat"></i> Repeat Trip
+              </button>
+            </div>
+            <div class="bg-[#1f2a3a] p-4 rounded-xl flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 sm:gap-0">
+              <div>
+                <p class="font-semibold">Lakeview Park Weekend</p>
+                <p class="text-gray-400 text-sm">May 12, 2024 - 64.1 miles</p>
+              </div>
+              <button class="bg-blue-800 px-4 py-2 rounded-lg flex items-center gap-2 justify-center">
+                <i class="fas fa-repeat"></i> Repeat Trip
+              </button>
+            </div>
+          </div>
+        </div>
+
+       
+        <div class="w-full lg:w-96 bg-[#1f2a3a] p-5 rounded-xl h-fit">
+          <h3 class="text-xl font-semibold mb-3">Nearby Chargers</h3>
+          <div class="h-64 md:h-[500px] bg-gray-300 rounded-lg overflow-hidden">
+            <iframe
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-122.517909%2C37.703056%2C-122.355347%2C37.832371&amp;layer=mapnik"
+              class="w-full h-full rounded-lg"
+            ></iframe>
+          </div>
+          <div class="flex flex-col sm:flex-row justify-between mt-3 gap-2">
+            <select class="bg-gray-700 px-3 py-2 rounded-lg w-full sm:w-1/2">
+              <option>Any Connection</option>
+            </select>
+            <select class="bg-gray-700 px-3 py-2 rounded-lg w-full sm:w-1/2">
+              <option>Any Speed</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
